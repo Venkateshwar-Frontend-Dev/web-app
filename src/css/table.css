@@ -1,0 +1,120 @@
+.custom-search-input {
+  width: 230px;
+  height: 40px;
+  border-radius: 10px !important;
+  background: var(--input-bg) !important;
+  border: 1px solid var(--input-border) !important;
+  transition: all 0.2s ease;
+}
+
+.custom-search-input input {
+  background: transparent !important;
+  color: var(--input-text) !important;
+}
+
+.custom-search-input input::placeholder {
+  color: var(--input-placeholder) !important;
+}
+
+.custom-search-input .ant-input-prefix {
+  color: var(--input-placeholder);
+  font-size: 16px;
+}
+
+.custom-search-input:hover {
+  border-color: var(--input-focus) !important;
+}
+
+.custom-search-input:focus,
+.custom-search-input:focus-within {
+  border-color: var(--input-focus) !important;
+  box-shadow: 0 0 0 2px rgba(22, 119, 255, 0.1);
+}
+
+.table-box {
+  border: 1px solid var(--input-border);
+  border-radius: 10px;
+  margin: 15px 0;
+}
+
+.table-box .table-box-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+}
+
+.table-box .table-box-head h6 {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--text-dark-color);
+  margin: 0;
+}
+
+.custom-table .ant-table-container {
+  border-inline-start-color: var(--input-border) !important;
+  border-top-color: var(--input-border) !important;
+  border-start-start-radius: 0 !important;
+  border-start-end-radius: 0 !important;
+}
+
+.custom-table table > thead > tr:first-child > *:first-child {
+  border-start-start-radius: 0 !important;
+}
+
+.custom-table table > thead > tr:first-child > *:last-child {
+  border-start-end-radius: 0 !important;
+}
+
+.custom-table tr {
+  border-color: var(--input-border);
+}
+
+.custom-table tr th,
+.custom-table tr td {
+  font-size: 13px;
+  font-weight: 400 !important;
+  color: var(--text-dark-light-color) !important;
+  background-color: var(--menu-bg-color) !important;
+  border-color: var(--input-border);
+  padding: 10px 12px !important;
+  border-inline-end-color: var(--input-border) !important;
+  border-bottom-color: var(--input-border) !important;
+  border-top-color: var(--input-border) !important;
+  white-space: nowrap;
+}
+
+.custom-table tr td {
+  background-color: var(--bg-light-color) !important;
+}
+
+.custom-table tr td .table-name {
+  font-size: 14px;
+  font-weight: 500 !important;
+  color: var(--text-dark-color) !important;
+}
+
+.ant-pagination-item {
+  background-color: var(--bg-light-color) !important;
+}
+
+.ant-pagination-item a,
+.ant-pagination-item-link {
+  color: var(--text-dark-color) !important;
+}
+
+.ant-pagination-item-link[disabled] {
+  opacity: 0.5;
+}
+.ant-pagination-options {
+  margin-right: 15px;
+}
+.ant-pagination-options .ant-select {
+  background: var(--input-bg) !important;
+  border: 1px solid var(--input-border) !important;
+  color: var(--input-text) !important;
+}
+
+.ant-pagination-options .ant-select-suffix {
+  color: var(--text-dark-light-color) !important;
+}

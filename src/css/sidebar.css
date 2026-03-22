@@ -1,0 +1,72 @@
+.sidebar {
+  background-color: var(--bg-light-color) !important;
+  border-right: 1px solid var(--input-border);
+  padding: 0 20px;
+}
+
+.sidebar .title-logo {
+  font-size: 32px;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+  color: var(--text-dark-color);
+}
+
+.ant-layout-sider-collapsed {
+  padding: 0;
+  text-align: center;
+}
+
+.sidebar .ant-menu-item-group-title {
+  color: var(--text-dark-light-color);
+  font-size: 13px !important;
+}
+
+.sidebar .ant-menu {
+  background-color: transparent;
+  border-inline-end: 0 !important;
+}
+
+.sidebar:not(.ant-layout-sider-collapsed) .ant-menu-item {
+  padding: 0 10px;
+  color: var(--text-dark-color);
+}
+
+.sidebar .ant-menu-item-selected {
+  background-color: var(--menu-bg-color);
+}
+
+.sidebar .ant-menu-item .ant-menu-title-content {
+  font-size: 14px;
+}
+
+.sidebar .ant-menu-item:hover {
+  background-color: var(--menu-bg-color) !important;
+  color: var(--text-dark-color) !important;
+}
+
+.sidebar .ant-drawer-header {
+  padding: 0;
+}
+
+.sidebar .ant-drawer-close {
+  background-color: var(--bg-light-color) !important;
+  position: absolute;
+  right: -29px;
+  top: 0;
+}
+
+.sidebar .anticon {
+  font-size: 17px !important;
+  color: var(--text-dark-light-color) !important;
+}
+
+.sidebar .ant-drawer-close .anticon {
+  color: red !important;
+  font-size: 14px !important;
+}
+
+@media (max-width: 487px) {
+  .sidebar .title-logo {
+    font-size: 25px;
+  }
+}

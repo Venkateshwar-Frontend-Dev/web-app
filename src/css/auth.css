@@ -1,0 +1,153 @@
+.auth-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 15px;
+}
+
+.auth-card {
+  width: 380px;
+  border-radius: 12px;
+  background: var(--card-bg);
+  border-color: var(--border-color);
+}
+
+.auth-card .ant-card-body {
+  padding: 35px;
+}
+
+.auth-title {
+  font-size: 18px;
+  color: var(--text-dark-color);
+  margin: 0;
+  text-align: center;
+  font-weight: 600;
+}
+
+.auth-title-two {
+  font-size: 14px;
+  color: var(--text-dark-light-color);
+  margin: 0;
+  text-align: center;
+  font-weight: 400;
+}
+
+.auth-title-two a {
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.auth-social {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.auth-social button {
+  font-size: 13px;
+  font-weight: 500;
+  background: var(--card-bg);
+  border-color: var(--border-color);
+  color: var(--text-dark-color);
+}
+
+.auth-devider span {
+  font-size: 12px;
+  color: var(--text-dark-light-color);
+}
+
+.field {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.input-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+
+.input-header a {
+  font-size: 13px;
+}
+
+.toggle {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 10px;
+  position: fixed;
+  top: 20px;
+  right: 20px;
+}
+
+.toggle .toggle-icon {
+  color: var(--yellow-color);
+}
+
+.light {
+  background: linear-gradient(135deg, #f0f2f5, #ffffff);
+}
+
+.dark {
+  background: linear-gradient(135deg, #141414, #1f1f1f);
+}
+
+.otp-icon {
+  font-size: 40px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.otp-desc {
+  display: block;
+  text-align: center;
+  color: var(--text-secondary);
+  margin-bottom: 20px;
+}
+
+.otp-container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.otp-input {
+  width: 45px;
+  height: 45px;
+  text-align: center;
+  font-size: 18px;
+  border-radius: 8px;
+
+  border: 1px solid var(--input-border);
+  background: var(--input-bg);
+  color: var(--input-text);
+
+  transition: all 0.2s ease;
+}
+
+.otp-input:focus {
+  outline: none;
+  border-color: var(--input-focus);
+  box-shadow: 0 0 0 2px rgba(64, 150, 255, 0.2);
+}
+
+.otp-resend {
+  display: block;
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+.otp-resend span {
+  color: var(--link-color);
+  cursor: pointer;
+}
+
+@media (max-width: 487px) {
+  .otp-input {
+    width: 35px;
+    height: 35px;
+  }
+}

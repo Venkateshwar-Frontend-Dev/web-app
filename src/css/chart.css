@@ -1,0 +1,17 @@
+.chart-card {
+  border: 1px solid var(--input-border);
+  border-radius: 12px;
+}
+
+.chart-card .chart-card-head {
+  border-bottom: 1px solid var(--input-border);
+  margin-bottom: 10px;
+}
+
+.chart-card h3 {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-dark-color);
+  margin: 0;
+  padding: 15px;
+}
